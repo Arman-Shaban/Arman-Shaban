@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 🖥 About Me:
 Computer Engineering student passionate about Python | Data Engineering | <br>and Machine Learning / Deep learning.<br>I enjoy combining engineering fundamentals with math to build data-driven<br>solutions.<br>Always learning and open to collaboration :)
 
 
