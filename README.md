@@ -1,24 +1,87 @@
-# 🖥 About Me:
-Computer Engineering student passionate about Python | Data Engineering | <br>and Machine Learning / Deep learning.<br>I enjoy combining engineering fundamentals with math to build data-driven<br>solutions.<br>Always learning and open to collaboration :)
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F14,50:14532D,100:1F7A45&height=210&section=header&text=Arman%20Shaban&fontSize=52&fontColor=D4AF37&fontAlignY=36&desc=Computer%20Engineering%20Student&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Arman Shaban, Computer Engineering Student" />
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:armanshaban67@gmail.com) 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=D4AF37&center=true&vCenter=true&width=600&lines=Python+%7C+Data+Engineering;Machine+Learning+%7C+Deep+Learning;Building+data-driven+solutions" alt="Python, Data Engineering, Machine Learning, Deep Learning" />
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Arman-Shaban&theme=aura&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Arman-Shaban&theme=aura&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Arman-Shaban&theme=aura&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<br/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Arman-Shaban&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D4AF37?style=for-the-badge&logo=gmail&logoColor=0B1F14)](mailto:armanshaban67@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=Arman-Shaban&style=for-the-badge&color=14532D&label=PROFILE+VIEWS)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Arman-Shaban&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Arman-Shaban&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👨‍💻 About Me
+
+I’m a **Computer Engineering student** passionate about **Python**, **Data Engineering**, and **Machine Learning / Deep Learning**.
+
+- 🧠 I combine engineering fundamentals with mathematics to build data-driven solutions
+- 🌱 I’m always learning and exploring
+- 🤝 I’m open to collaboration
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Languages & Databases**
+
+![Python](https://img.shields.io/badge/Python-14532D?style=for-the-badge&logo=python&logoColor=D4AF37)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-D4AF37?style=for-the-badge&logo=postgresql&logoColor=0B1F14)
+
+**Data Science & Machine Learning**
+
+![NumPy](https://img.shields.io/badge/NumPy-14532D?style=for-the-badge&logo=numpy&logoColor=D4AF37)
+![Pandas](https://img.shields.io/badge/Pandas-D4AF37?style=for-the-badge&logo=pandas&logoColor=0B1F14)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-14532D?style=for-the-badge&logo=python&logoColor=D4AF37)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-D4AF37?style=for-the-badge&logo=scikit-learn&logoColor=0B1F14)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-14532D?style=for-the-badge&logo=tensorflow&logoColor=D4AF37)
+
+**Cloud & Tools**
+
+![Azure](https://img.shields.io/badge/Azure-D4AF37?style=for-the-badge&logo=microsoftazure&logoColor=0B1F14)
+![Docker](https://img.shields.io/badge/Docker-14532D?style=for-the-badge&logo=docker&logoColor=D4AF37)
+![Git](https://img.shields.io/badge/Git-D4AF37?style=for-the-badge&logo=git&logoColor=0B1F14)
+![GitHub](https://img.shields.io/badge/GitHub-14532D?style=for-the-badge&logo=github&logoColor=D4AF37)
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.shion.dev/api?username=Arman-Shaban&bg_color=0B1F14&title_color=D4AF37&text_color=E8E2C8&icon_color=D4AF37&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Arman-Shaban&bg_color=0B1F14&title_color=D4AF37&text_color=E8E2C8&icon_color=D4AF37&hide_border=true&layout=compact" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=Arman-Shaban&background=0B1F14&ring=D4AF37&fire=D4AF37&currStreakNum=E8E2C8&sideNums=E8E2C8&currStreakLabel=D4AF37&sideLabels=D4AF37&dates=8FBF9F&stroke=14532D&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Arman-Shaban&theme=gruvbox&no-frame=true&no-bg=true&margin-w=8&column=4" alt="GitHub trophies" />
+
+</div>
+
+---
+
+## 🔝 Top Contributed Repositories
+
+<div align="center">
+
+<img src="https://github-contributor-stats.vercel.app/api?username=Arman-Shaban&limit=5&theme=dark&bg_color=0B1F14&title_color=D4AF37&text_color=E8E2C8&icon_color=D4AF37&combine_all_yearly_contributions=true" alt="Top contributed repositories" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F7A45,50:14532D,100:0B1F14&height=110&section=footer" width="100%" alt="" />
+
+</div>
