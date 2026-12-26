@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F14,50:14532D,100:1F7A45&height=210&section=header&text=Arman%20Shaban&fontSize=52&fontColor=D4AF37&fontAlignY=36&desc=Computer%20Engineering%20Student&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Arman Shaban, Computer Engineering Student" />
+<img src="https://my-capsule-phi.vercel.app/api?text=Arman%20Shaban&subtitle=Computer%20Engineering%20Student&particleCount=30&background=%230B1F14,%2314532D" width="100%" alt="Arman Shaban" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=D4AF37&center=true&vCenter=true&width=600&lines=Python+%7C+Data+Engineering;Machine+Learning+%7C+Deep+Learning;Building+data-driven+solutions" alt="Python, Data Engineering, Machine Learning, Deep Learning" />
 
