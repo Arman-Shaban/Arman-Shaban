@@ -19,7 +19,7 @@ I’m a **Computer Engineering student** passionate about **Python**, **Data Eng
 
 - 🧠 I combine engineering fundamentals with mathematics to build data-driven solutions
 - 🌱 I’m always learning and exploring
-- 🤝 I’m open to collaboration
+- 🤝 I’m open to collaboration.
 
 ---
 
